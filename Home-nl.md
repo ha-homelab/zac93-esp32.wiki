@@ -1,0 +1,45 @@
+# Documentatie voor ZAC93 + ESP32
+
+<!-- language-navigation:start -->
+<p dir="ltr">
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home" lang="en" dir="ltr">English</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-ar" lang="ar" dir="rtl">العربية</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-bn" lang="bn" dir="ltr">বাংলা</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-cs" lang="cs" dir="ltr">Čeština</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-de" lang="de" dir="ltr">Deutsch</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-es" lang="es" dir="ltr">Español</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-fa" lang="fa" dir="rtl">فارسی</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-fr" lang="fr" dir="ltr">Français</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-he" lang="he" dir="rtl">עברית</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-hi" lang="hi" dir="ltr">हिन्दी</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-id" lang="id" dir="ltr">Bahasa Indonesia</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-it" lang="it" dir="ltr">Italiano</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-ja" lang="ja" dir="ltr">日本語</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-ko" lang="ko" dir="ltr">한국어</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-nl" lang="nl" dir="ltr">Nederlands</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-pl" lang="pl" dir="ltr">Polski</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-pt" lang="pt" dir="ltr">Português</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-ru" lang="ru" dir="ltr">Русский</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-th" lang="th" dir="ltr">ไทย</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-tr" lang="tr" dir="ltr">Türkçe</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-uk" lang="uk" dir="ltr">Українська</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-vi" lang="vi" dir="ltr">Tiếng Việt</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a> ·
+<a href="https://github.com/ha-homelab/zac93-esp32/wiki/Home-zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a>
+</p>
+<!-- language-navigation:end -->
+
+Dit zijn wiki-bronpagina’s onder versiebeheer. Hun aanwezigheid in de repository betekent op zichzelf niet dat ze in de afzonderlijke GitHub Wiki zijn gepubliceerd. De uitgebreide brondocumenten blijven leidend; navigatiepagina’s verwijzen ernaar in plaats van een tweede pinindeling bij te houden.
+
+**De ingebruikname van de hardware staat nog open.** Lees het [validatieverslag](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/validation.md) voordat u softwarecontroles als fysiek bewijs beschouwt.
+
+- [Verbinding en eerste opname in het netwerk](https://github.com/ha-homelab/zac93-esp32/wiki/Connection-nl).
+- [Probleemoplossing en herstel](https://github.com/ha-homelab/zac93-esp32/wiki/Troubleshooting-nl).
+- [Hardwarefoto’s en beide bedradingsreferenties](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/hardware.md).
+- [Firmware installeren](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/firmware.md).
+- [Ingebruikname en back-ups](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/commissioning.md).
+- [Verwante offlinehulpmiddelen en hun beperkingen](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/community-tools.md).
+- [Bronnen en illustratievermeldingen](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/docs/sources.md).
+- [Bijdragen](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/CONTRIBUTING.md) en [beveiliging](https://github.com/ha-homelab/zac93-esp32/blob/5995904772bc8b420571393327e4bec0c073a971/SECURITY.md).
+
+![Systeemarchitectuur](https://raw.githubusercontent.com/ha-homelab/zac93-esp32/5995904772bc8b420571393327e4bec0c073a971/assets/diagrams/architecture.svg)
